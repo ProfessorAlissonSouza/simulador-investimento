@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simulador do Mercado - 12 Meses</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="topo">
+        <div>
+            <span class="etiqueta">EDUCAÇÃO FINANCEIRA</span>
+            <h1>Simulador do Mercado</h1>
+            <p>Um ano de decisões, riscos, crises e oportunidades.</p>
+        </div>
+
+        <div class="simulacao-info">
+            <span>Simulação</span>
+            <strong id="simulationId">---</strong>
+        </div>
+    </header>
+
+
+    <main class="container">
+
+        <!-- ÁREA SUPERIOR -->
+        <section class="painel-superior">
+
+            <div>
+                <span id="mesIndicador">MÊS 1 DE 12</span>
+                <h2 id="mesNome">Janeiro</h2>
+            </div>
+
+            <button id="btnNova" class="btn btn-secundario">
+                ↻ Nova simulação
+            </button>
+
+        </section>
+
+
+        <!-- BARRA DE PROGRESSO -->
+        <div class="barra-fundo">
+            <div id="barraProgresso" class="barra-progresso"></div>
+        </div>
+
+
+        <!-- SLIDE PRINCIPAL -->
+        <section id="slideMes">
+
+            <article class="noticia">
+
+                <div class="noticia-topo">
+                    <span id="categoriaEvento" class="categoria">
+                        MERCADO
+                    </span>
+
+                    <span class="noticia-ficticia">
+                        NOTÍCIA FICTÍCIA
+                    </span>
+                </div>
+
+                <h2 id="tituloEvento">
+                    Título do acontecimento
+                </h2>
+
+                <p id="descricaoEvento">
+                    Descrição do acontecimento.
+                </p>
+
+            </article>
+
+
+            <!-- MERCADOS -->
+            <section>
+
+                <div class="titulo-secao">
+                    <div>
+                        <span class="numero-secao">01</span>
+                        <h3>Impacto nos investimentos</h3>
+                    </div>
+
+                    <p>Variação simulada no mês</p>
+                </div>
+
+
+                <div id="impactosMercado" class="grade-mercados">
+
+                    <!-- Criado pelo JavaScript -->
+
+                </div>
+
+            </section>
+
+
+            <!-- PERFIS -->
+            <section>
+
+                <div class="titulo-secao">
+                    <div>
+                        <span class="numero-secao">02</span>
+                        <h3>Como ficaram os investidores?</h3>
+                    </div>
+
+                    <p>Todos começaram com R$ 10.000</p>
+                </div>
+
+
+                <div id="cardsPerfis" class="grade-perfis">
+
+                    <!-- Criado pelo JavaScript -->
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- TELA FINAL -->
+        <section id="slideFinal" class="oculto">
+
+            <article class="final-cabecalho">
+
+                <span class="etiqueta">FIM DA SIMULAÇÃO</span>
+
+                <h2>Depois de 12 meses...</h2>
+
+                <p>
+                    Os três investidores enfrentaram exatamente os mesmos
+                    acontecimentos, mas seus patrimônios reagiram de maneiras
+                    diferentes.
+                </p>
+
+            </article>
+
+
+            <div id="rankingFinal" class="ranking-final">
+
+                <!-- Criado pelo JavaScript -->
+
+            </div>
+
+
+            <section class="reflexao">
+
+                <span class="numero-secao">DISCUSSÃO</span>
+
+                <h3>Agora analise a simulação</h3>
+
+                <div class="perguntas">
+
+                    <div>
+                        <strong>01</strong>
+                        <p>
+                            Qual perfil terminou com o maior patrimônio?
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>02</strong>
+                        <p>
+                            O perfil vencedor também foi o que sofreu
+                            as maiores oscilações?
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>03</strong>
+                        <p>
+                            Em quais meses o investidor agressivo foi
+                            beneficiado pelo risco?
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>04</strong>
+                        <p>
+                            Em quais momentos o perfil conservador ficou
+                            mais protegido?
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>05</strong>
+                        <p>
+                            Ganhar mais nesta simulação significa que um
+                            perfil é sempre melhor que os outros?
+                        </p>
+                    </div>
+
+                    <div>
+                        <strong>06</strong>
+                        <p>
+                            Qual perfil seria mais adequado para alguém
+                            que precisará do dinheiro em pouco tempo?
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <!-- NAVEGAÇÃO -->
+        <nav class="controles">
+
+            <button id="btnAnterior" class="btn btn-secundario">
+                ← Mês anterior
+            </button>
+
+            <div id="contadorSlides">
+                1 / 12
+            </div>
+
+            <button id="btnProximo" class="btn btn-principal">
+                Próximo mês →
+            </button>
+
+        </nav>
+
+
+        <footer>
+            <p>
+                Simulação exclusivamente educacional.
+                Empresas, instituições, países e acontecimentos apresentados
+                nesta atividade são fictícios.
+            </p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
